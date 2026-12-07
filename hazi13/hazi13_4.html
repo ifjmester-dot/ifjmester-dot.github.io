@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dobókocka - 3 dobás, újradobás választással</title>
+  <style>
+    .vezerlo {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .asztal {
+      display: flex;
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .kocka {
+      width: 68px;
+      height: 68px;
+      border: 2px solid #222;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: bold;
+      background: #fafafa;
+      cursor: pointer;
+      user-select: none;
+    }
+    .kocka span {
+      font-size: 11px;
+      font-weight: normal;
+      margin-top: 2px;
+    }
+    .kocka.tartott {
+      background: #d8f3dc;
+      border-color: #2d6a4f;
+    }
+  </style>
+</head>
+<body>
+  <div class="vezerlo">
+    <button id="dobasBtn" type="button">Dobás</button>
+    <button id="ujKorBtn" type="button">Új kör</button>
+    <span id="allapot">Dobás: 0 / 3</span>
+  </div>
+
+  <div id="asztal" class="asztal"></div>
+
+  <script src="hazi13_4.js"></script>
+</body>
+</html>
